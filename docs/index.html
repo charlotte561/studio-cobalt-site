@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Cobalt: small apps you buy once</title>
+<meta name="description" content="Studio Cobalt makes small apps that do one job. No subscription, no account, and we never see your data.">
+<link rel="canonical" href="https://studiocobalt.nl/">
+<meta name="theme-color" content="#FFF6FB">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Studio Cobalt">
+<meta property="og:title" content="Buy it once. It's yours.">
+<meta property="og:description" content="Small apps that do one job. No subscription, no account, and we never see your data.">
+<meta property="og:url" content="https://studiocobalt.nl/">
+<meta property="og:image" content="https://studiocobalt.nl/img/social-share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Buy it once. It's yours. Next to it, a pink CD player with the Studio Cobalt logo on the disc.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/audiowide-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="page">
+
+<header class="top">
+  <img class="logo" src="img/logo.svg" width="297" height="70" alt="Studio Cobalt">
+  <h1>Buy it once. It's yours.</h1>
+</header>
+
+<main>
+
+<!-- One <article class="product"> per app. The grid makes room for more by itself. -->
+<section class="shop" aria-label="Apps">
+
+  <article class="product panel" id="undertow">
+    <div class="window window-lilac">
+      <div class="drop">
+        <div class="phone phone-lilac tilt">
+          <div class="bezel"><img class="screen" src="img/undertow-screen.webp" width="534" height="1160" alt="Undertow on an iPhone: a ring in four colours and today's cycle day"></div>
+          <span class="glare"></span>
+        </div>
+      </div>
+    </div>
+    <div class="info">
+      <div class="name">
+        <div class="lens"><img src="img/undertow-icon.webp" width="168" height="168" alt=""></div>
+        <div><h2>Undertow</h2><p class="price">€8 once</p></div>
+      </div>
+      <p class="pitch">A cycle tracker that never leaves your phone.</p>
+      <p><a class="button" href="https://apps.apple.com/app/id6817460115"><span>Get it on the App Store<span class="sr">: Undertow</span></span></a></p>
+      <dl>
+        <div><dt>Runs on</dt><dd>iPhone, iOS 17 or later</dd></div>
+        <div><dt>Privacy</dt><dd>Makes no network requests at all.</dd></div>
+      </dl>
+    </div>
+  </article>
+
+  <article class="product panel" id="breaktime">
+    <div class="window window-butter">
+      <div class="drop drop-2">
+        <div class="mac tilt">
+          <div class="mac-body shell">
+            <div class="bezel"><img class="screen" src="img/breaktime-screen.webp" width="720" height="450" alt="Breaktime on a Mac: Mochi the pink cat asks you to stretch your legs"></div>
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+            <span class="glare"></span>
+          </div>
+          <div class="mac-neck"></div>
+          <div class="mac-foot shell"></div>
+        </div>
+      </div>
+    </div>
+    <div class="info">
+      <div class="name">
+        <div class="lens"><img class="inset" src="img/breaktime-icon.webp" width="168" height="168" alt=""></div>
+        <div><h2>Breaktime</h2><p class="price">Free</p></div>
+      </div>
+      <p class="pitch">Fills your Mac's screen every hour, so you actually take a break.</p>
+      <p><a class="button" href="https://apps.apple.com/app/breaktime-break-reminder/id6842166687"><span>Get it on the App Store<span class="sr">: Breaktime</span></span></a></p>
+      <dl>
+        <div><dt>Runs on</dt><dd>Mac, macOS 14 or later, with an optional iPhone step counter</dd></div>
+        <div><dt>Privacy</dt><dd>Mac and iPhone talk through your own private iCloud.</dd></div>
+      </dl>
+    </div>
+  </article>
+
+  <article class="product panel" id="weights-progress">
+    <div class="window window-coral">
+      <div class="drop drop-3">
+        <div class="phone phone-coral tilt">
+          <div class="bezel"><div class="screen screen-short"><img src="img/weights-progress-screen.webp" width="568" height="833" alt="Weights Progress on an iPhone: say or type an exercise, the weight, reps and sets"></div></div>
+          <span class="glare"></span>
+        </div>
+      </div>
+    </div>
+    <div class="info">
+      <div class="name">
+        <div class="lens"><img src="img/weights-progress-icon.webp" width="168" height="168" alt=""></div>
+        <div><h2>Weights Progress</h2><p class="price">Free</p></div>
+      </div>
+      <p class="pitch">Log your lifts and see a graph for every exercise.</p>
+      <p><span class="button button-soon"><span>Coming soon</span></span></p>
+      <dl>
+        <div><dt>Runs on</dt><dd>iPhone, iOS 17 or later</dd></div>
+        <div><dt>Privacy</dt><dd>Your log syncs through your own private iCloud.</dd></div>
+      </dl>
+    </div>
+  </article>
+
+</section>
+
+<section class="idea" aria-labelledby="idea-title">
+  <div class="player shell">
+    <div class="player-rim"></div>
+    <div class="player-well"></div>
+    <div class="disc" id="disc">
+      <img src="img/disc-label.svg" width="200" height="200" alt="">
+      <span class="disc-hub"></span>
+      <span class="disc-hole"></span>
+    </div>
+    <div class="player-shine"></div>
+    <div class="player-controls">
+      <span class="display">Yours to keep</span>
+      <button class="button button-round" id="disc-button" type="button" aria-label="Stop the disc" hidden>
+        <svg width="26" height="26" viewBox="0 0 26 26" fill="#fff" aria-hidden="true"><path class="icon-pause" d="M6 4h5v18H6zM15 4h5v18h-5z"/><path class="icon-play" d="M7 3 22 13 7 23Z"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="story">
+    <h2 id="idea-title">Remember software on a CD?</h2>
+    <p>You bought a program, installed it, and that was it. If a new version came out, you could buy it. If you were happy with the old one, you kept it.</p>
+    <p class="punch">We make apps that way.</p>
+    <p class="small">Studio Cobalt makes small apps that do one job. No subscription, no account, and we never see your data.</p>
+  </div>
+
+  <ul class="points">
+    <li class="panel">
+      <div class="lens lens-icon"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M4 15V6a2 2 0 0 1 2-2h9l15 15-11 11z"/><path d="M11 11h.1"/></svg></div>
+      <div><h3>Pay once, or not at all.</h3><p>No subscriptions in any of our apps.</p></div>
+    </li>
+    <li class="panel">
+      <div class="lens lens-icon"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="6" y="15" width="22" height="15" rx="4"/><path d="M11 15v-4a6 6 0 0 1 12 0v4"/></svg></div>
+      <div><h3>Your data stays yours.</h3><p>No accounts, no tracking and no servers of ours.</p></div>
+    </li>
+    <li class="panel">
+      <div class="lens lens-icon"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="13"/><path d="M13.5 13.5 17 11v12"/></svg></div>
+      <div><h3>One app, one job.</h3><p>Small enough to understand in a minute.</p></div>
+    </li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+  <!-- script.js puts the address together after a click, so bots don't find it in this file. -->
+  <p class="contact" id="contact">For inquiries, email us:
+    <button class="button button-small" id="show-email" type="button" hidden><span>Show email address</span></button>
+    <noscript>info at our domain name, studiocobalt dot nl</noscript>
+  </p>
+  <p class="counter"><span class="digits" aria-hidden="true"><i>0</i><i>0</i><i>0</i><i>0</i><i>0</i></span> visitors counted, because we don't count visitors.</p>
+  <p>Studio Cobalt · the Netherlands · KvK 69589283 · No cookies, no trackers.</p>
+</footer>
+
+</div>
+</body>
+</html>

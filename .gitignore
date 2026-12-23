@@ -1,0 +1,5 @@
+# Only the website goes online.
+/*
+!/.gitignore
+!/docs/
+.DS_Store
